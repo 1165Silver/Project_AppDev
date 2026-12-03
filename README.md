@@ -1,4 +1,4 @@
-# MVC Project
+# MVC Project - Lapuz
 
 Subject Course: COMP 019 Application Development and Emerging Technologies
 
