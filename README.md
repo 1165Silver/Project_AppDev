@@ -1,4 +1,4 @@
-# MVC Project
+# MVC Project - Gatmen
 
 Subject Course: COMP 019 Application Development and Emerging Technologies
 
