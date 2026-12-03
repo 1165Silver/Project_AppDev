@@ -12,7 +12,7 @@ A web application built with ASP.NET Core MVC (.NET 10). It contains the profile
 | Name | Section |
 |---|---|
 | Alliah M. Gatmen | BSCS 3-2 |
-| Katrice Ann T. Lapuz | BSCS 3-2 |
+| Katrice Anne T. Lapuz | BSCS 3-2 |
 
 ## Branches
 
